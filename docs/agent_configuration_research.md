@@ -28,6 +28,8 @@ I undertook a task to modernize and optimize the existing `.github/copilot-instr
     *   *Troubleshooting:* I investigated whether the file update caused this (correlation vs. causation) by checking the timestamps. The error occurred *before* any file edits, confirming it was a transient infrastructure issue, not a configuration error.
     *   *Resolution:* Retried the tool in a subsequent turn, and it functioned correctly.
 *   **Initial Verification:** The user asked to "check what happened" regarding the error. I had to verify that removing the trigger *instructions* didn't break the trigger *tool*. It was confirmed that the tool relies on the underlying MCP server state, not the markdown instructions file.
+*   **Rule file name issue while i was copying**
+    * while copying the rules file name i have forget to remove the white space  before .github, it it created new file and created a bit ambuigity and created new file which was a bit tricky
 
 ## 4. Insights Gained
 *   **Prompts are Code:** Just like code, rules files bit-rot. The old instructions were "bloated code" that needed refactoring. Treating prompts with the same rigor as source code (versioning, debugging, refactoring) is essential.
